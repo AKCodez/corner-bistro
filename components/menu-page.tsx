@@ -1,6 +1,7 @@
 "use client"
 
 import { useEffect, useState } from "react"
+import Image from "next/image"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 
@@ -41,13 +42,22 @@ export default function MenuPage() {
   return (
     <div className="min-h-screen bg-background">
       {/* Header Navigation */}
-      <header className="border-b border-border bg-card">
+      <header className="border-b border-gray-800 bg-black">
         <div className="mx-auto max-w-5xl px-8 py-5 flex items-center justify-between">
-          <h1 className="text-4xl font-bold text-primary">The Corner Bistro</h1>
+          <Link href="/" className="flex items-center gap-3 hover:opacity-80 transition">
+            <Image 
+              src="/logo.png" 
+              alt="The Corner Bistro Logo" 
+              width={50} 
+              height={50}
+              className="object-contain"
+            />
+            <h1 className="text-4xl font-bold text-white">The Corner Bistro</h1>
+          </Link>
           <nav className="flex items-center gap-8">
-            <span className="text-base text-foreground font-medium">Est. 1987</span>
+            <span className="text-base text-gray-300 font-medium">Est. 1987</span>
             {!isSignedIn && (
-              <Link href="/signup" className="text-base font-semibold text-primary hover:text-accent transition">
+              <Link href="/signup" className="text-base font-semibold text-white hover:text-gray-300 transition">
                 Sign Up
               </Link>
             )}

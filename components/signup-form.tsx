@@ -3,6 +3,7 @@
 import type React from "react"
 
 import { useState } from "react"
+import Image from "next/image"
 import Link from "next/link"
 import { useRouter } from "next/navigation"
 import { Button } from "@/components/ui/button"
@@ -53,10 +54,17 @@ export default function SignUpForm() {
   return (
     <div className="min-h-screen bg-background">
       {/* Header */}
-      <header className="border-b border-border bg-card">
+      <header className="border-b border-gray-800 bg-black">
         <div className="mx-auto max-w-2xl px-8 py-5 flex items-center justify-between">
-          <Link href="/" className="hover:opacity-70 transition">
-            <h1 className="text-3xl font-bold text-primary">The Corner Bistro</h1>
+          <Link href="/" className="flex items-center gap-3 hover:opacity-80 transition">
+            <Image 
+              src="/logo.png" 
+              alt="The Corner Bistro Logo" 
+              width={40} 
+              height={40}
+              className="object-contain"
+            />
+            <h1 className="text-3xl font-bold text-white">The Corner Bistro</h1>
           </Link>
         </div>
       </header>

@@ -18,6 +18,9 @@ export const metadata: Metadata = {
   title: "The Corner Bistro",
   description: "Classic French bistro dining experience",
   generator: "v0.app",
+  icons: {
+    icon: "/favicon.ico",
+  },
 }
 
 export default function RootLayout({
