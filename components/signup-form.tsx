@@ -14,18 +14,18 @@ export default function SignUpForm() {
   const { toast } = useToast()
   const router = useRouter()
   const [formData, setFormData] = useState({
-    email: "",
-    password: "",
-    confirmPassword: "",
-    cardNumber: "",
-    cardExpiry: "",
-    cardCVV: "",
-    addressLine1: "",
-    addressLine2: "",
-    city: "",
-    state: "",
-    zipCode: "",
-    country: "",
+    email: "john.doe@example.com",
+    password: "SecurePass123!",
+    confirmPassword: "SecurePass123!",
+    cardNumber: "4532 1234 5678 9010",
+    cardExpiry: "12/25",
+    cardCVV: "123",
+    addressLine1: "123 Main Street",
+    addressLine2: "Apt 4B",
+    city: "New York",
+    state: "NY",
+    zipCode: "10001",
+    country: "United States",
   })
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -43,7 +43,7 @@ export default function SignUpForm() {
     localStorage.setItem("signedIn", "true")
     toast({
       title: "Account created",
-      description: "Your account has been successfully created.",
+      description: "Your account has been successfully created. Enjoy the 50% off your first meal!",
     })
     // Redirect to home page after a short delay
     setTimeout(() => {
